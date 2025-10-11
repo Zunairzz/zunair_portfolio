@@ -1,0 +1,42 @@
+.profile-btn {
+    background-color: transparent;
+    border: 1px solid #ffffff;
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+    font-size: 0.875rem;
+    color: #ffffff;
+    cursor: pointer;
+    transition: background-color 200ms ease, color 200ms ease, transform 120ms ease;
+}
+
+.profile-btn:hover {
+    background-color: #ff6600;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.profile-btn:focus {
+    outline: 3px solid #ffc9b2;
+    outline-offset: 1px;
+}
+
+.profile-btn:active {
+    transform: translateY(0);
+    transition-duration: 80ms;
+}
+
+.hire-me-btn {
+    background-color: #ff8332;
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+    font-size: 0.875rem;
+    color: #ffffff;
+    cursor: pointer;
+    transition: background-color 200ms ease, color 200ms ease, transform 120ms ease;
+}
+
+.hire-me-btn:hover {
+    background-color: #ff6600;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
